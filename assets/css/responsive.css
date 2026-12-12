@@ -1,0 +1,42 @@
+@media (max-width: 992px) {
+	.grid-4 {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+	}
+	.grid-3 {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+	}
+}
+
+@media (max-width: 680px) {
+	.nav-toggle {
+		display: inline-flex;
+	}
+
+	.nav-menu {
+		display: none;
+		position: absolute;
+		top: 72px;
+		left: 0;
+		right: 0;
+		background-color: var(--color-surface);
+		border-bottom: 1px solid var(--color-border);
+		flex-direction: column;
+		align-items: stretch;
+		padding: var(--spacing-md);
+		box-shadow: var(--shadow-md);
+	}
+
+	.nav-menu.is-open {
+		display: flex;
+	}
+
+	.grid-2,
+	.grid-3,
+	.grid-4 {
+		grid-template-columns: 1fr;
+	}
+
+	.header-inner {
+		position: relative;
+	}
+}

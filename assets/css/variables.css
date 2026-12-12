@@ -1,0 +1,67 @@
+:root {
+	/* Colores institucionales DIF y superficies */
+	--color-primary: #6b1d34;
+	--color-primary-hover: #4e1325;
+	--color-primary-soft: #f7ecef;
+	--color-secondary: #8c6d3f;
+	--color-secondary-soft: #f9f4eb;
+	--color-accent: #1d5c78;
+
+	--color-background: #f4f6f8;
+	--color-surface: #ffffff;
+	--color-surface-alt: #eef2f6;
+	--color-border: #d5dde5;
+
+	/* Colores de texto */
+	--color-text-primary: #1a222c;
+	--color-text-secondary: #4d5b6c;
+	--color-text-muted: #6e7d8f;
+	--color-text-inverse: #ffffff;
+
+	/* Estados y alertas */
+	--color-success: #1b7a43;
+	--color-success-bg: #e7f6ed;
+	--color-warning: #9a5b00;
+	--color-warning-bg: #fff5e5;
+	--color-danger: #b42318;
+	--color-danger-bg: #fef3f2;
+	--color-info: #175cd3;
+	--color-info-bg: #eff8ff;
+
+	/* Tipografía */
+	--font-primary: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+	--font-display: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+	--font-size-xs: 0.75rem;
+	--font-size-sm: 0.875rem;
+	--font-size-base: 1rem;
+	--font-size-lg: 1.125rem;
+	--font-size-xl: 1.35rem;
+	--font-size-2xl: 1.75rem;
+	--font-size-tv-folio: 2.5rem;
+
+	/* Espaciados */
+	--spacing-xs: 0.25rem;
+	--spacing-sm: 0.5rem;
+	--spacing-md: 1rem;
+	--spacing-lg: 1.5rem;
+	--spacing-xl: 2.25rem;
+
+	/* Bordes y sombras */
+	--border-radius-sm: 6px;
+	--border-radius-md: 10px;
+	--border-radius-lg: 16px;
+	--border-radius-pill: 999px;
+
+	--shadow-sm: 0 1px 3px rgba(16, 24, 40, 0.08);
+	--shadow-md: 0 4px 12px rgba(16, 24, 40, 0.1);
+	--shadow-lg: 0 12px 28px rgba(16, 24, 40, 0.14);
+
+	/* Transiciones y medidas */
+	--transition-fast: 0.15s ease;
+	--transition-base: 0.25s ease;
+	--container-max: 1280px;
+
+	/* Breakpoints de referencia */
+	--bp-tablet: 992px;
+	--bp-mobile: 680px;
+}
